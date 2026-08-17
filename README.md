@@ -14,11 +14,11 @@
 
 ## &nbsp; About Me
 
-I'm a Full Stack Web Developer focused on building clean, scalable, and well-structured applications. My core stack revolves around **React**, **NestJS**, and **PostgreSQL** — a combination that allows me to deliver solid solutions from the UI layer down to the database.
+I'm a Full Stack Web Developer focused on building clean, scalable, and well-structured applications. My core stack revolves around **React**, **NestJS**, and **PostgreSQL** a combination that allows me to deliver solid solutions from the UI layer down to the database.
 
 Beyond my primary stack, I also work with **.NET**, **MySQL**, and **Flutter**, which gives me flexibility to adapt to different project requirements and explore new approaches to problem-solving.
 
-I believe that writing maintainable code is just as important as making things work. Every day, I actively work on strengthening my weak points as a developer — whether that means diving deeper into architecture patterns, improving my debugging workflow, or learning a new tool that makes my work more efficient.
+I believe that writing maintainable code is just as important as making things work. Every day, I actively work on strengthening my weak points as a developer whether that means diving deeper into architecture patterns, improving my debugging workflow, or learning a new tool that makes my work more efficient.
 
 My goal is to keep growing through real-world projects and meaningful technical challenges, one commit at a time.
 
@@ -60,17 +60,17 @@ My goal is to keep growing through real-world projects and meaningful technical 
 <div align="left">
 
 <!-- LinkedIn — Replace TU_LINKEDIN_AQUI with your LinkedIn profile URL -->
-<a href="TU_LINKEDIN_AQUI">
+<a href="https://www.linkedin.com/in/joséalvaradoorellana">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
 <!-- Gmail — Replace TU_CORREO_AQUI with your email address -->
-<a href="mailto:TU_CORREO_AQUI">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=boanerges5orellana@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 &nbsp;
 <!-- CV — Replace TU_CV_AQUI with the URL or relative path to your CV PDF file -->
-<a href="TU_CV_AQUI">
+<a href="https://drive.google.com/uc?export=download&id=1ut_yU9SyoFAHI_bsCjGIfiPqPEmZBYrc">
   <img src="https://img.shields.io/badge/Download_CV-1a1b27?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" />
 </a>
 
