@@ -14,7 +14,7 @@
 
 ## &nbsp; About Me
 
-I'm a Full Stack Web Developer focused on building clean, scalable, and well-structured applications. My core stack revolves around **React**, **NestJS**, and **PostgreSQL** a combination that allows me to deliver solid solutions from the UI layer down to the database.
+I'm a Full Stack Web Developer focused on building clean, scalable, and well-structured applications. My core stack revolves around **NextJS**, **NestJS**, and **PostgreSQL** a combination that allows me to deliver solid solutions from the UI layer down to the database.
 
 Beyond my primary stack, I also work with **.NET**, **MySQL**, and **Flutter**, which gives me flexibility to adapt to different project requirements and explore new approaches to problem-solving.
 
@@ -30,7 +30,7 @@ My goal is to keep growing through real-world projects and meaningful technical 
   <tr>
     <td align="center" width="140"><strong>Frontend</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs" height="40" alt="Frontend" />
+      <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Frontend" />
     </td>
   </tr>
   <tr>
