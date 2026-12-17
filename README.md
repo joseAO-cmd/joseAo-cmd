@@ -70,7 +70,7 @@ My goal is to keep growing through real-world projects and meaningful technical 
 </a>
 &nbsp;
 <!-- CV — Replace TU_CV_AQUI with the URL or relative path to your CV PDF file -->
-<a href="https://drive.google.com/uc?export=download&id=1ut_yU9SyoFAHI_bsCjGIfiPqPEmZBYrc">
+<a href="https://drive.google.com/file/d/12X21wv2xQ-mNjvYdNhjHaHzWzybc7ugD/view?usp=drive_link">
   <img src="https://img.shields.io/badge/Download_CV-1a1b27?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" />
 </a>
 
